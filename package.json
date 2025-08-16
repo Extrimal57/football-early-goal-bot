@@ -1,0 +1,17 @@
+{
+  "name": "early-goal-bot",
+  "version": "1.0.0",
+  "main": "early-goal-bot.js",
+  "scripts": {
+    "start": "node early-goal-bot.js"
+  },
+  "dependencies": {
+    "telegraf": "^4.16.3",
+    "axios": "^1.6.7",
+    "cheerio": "^1.0.0-rc.12",
+    "node-cron": "^3.0.2"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
